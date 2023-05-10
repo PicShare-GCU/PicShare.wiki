@@ -16,11 +16,11 @@ In short, people don't know the various cocktail recipes. For these reasons, the
 
 So, we wanted to create an application where you can easily find the liquor you want to know about and share recipes for various cocktails.
 
-###### _(Home Liquor: liquor drunk at home)_
+ _(Home Liquor: liquor drunk at home)_
 
-###### _(Drink Alone: drinking liquor alone)_
+ _(Drink Alone: drinking liquor alone)_
 
-###### _(Hometending: Home + Bartending)_
+ _(Hometending: Home + Bartending)_
 
 # 03 Goal
 1. Lowering the barriers to entry into cocktails
