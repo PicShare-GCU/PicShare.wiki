@@ -23,8 +23,9 @@ So, we wanted to create an application where you can easily find the liquor you 
 ###### _(Hometending: Home + Bartending)_
 
 # 03 Goal
-1. Lowering the barriers to entry into cocktails
-2. Forming an online cocktail community suitable for the MZ generation who pursues the latest trends and unique experiences
+**1. Lowering the barriers to entry into cocktails**
+
+**2. Forming an online cocktail community suitable for the MZ generation who pursues the latest trends and unique experiences**
 
 # 04 Introduction
 The PicShare Project is a community app that recognizes liquor with a camera and tells you how to make a cocktail containing that liquor. That is, cocktails containing the corresponding liquor are introduced (Output) through liquor recognition (Input). In addition, this project has a communication function, so you can post your own cocktail making method, and you can easily find what you want by analyzing reviews with 'category classification according to taste'. The core technologies used in this project are computer vision and natural language processing.
@@ -33,6 +34,21 @@ PicShare makes it easy to know the liquor you have been gifted and the liquor yo
 
 The composition of this project is divided into three categories: liquor recognition, review analysis, and community. We used the liquor product image dataset, which is public data provided by AIHub, and built a test dataset through crawling to check performance in real life. The liquor recognizer is a machine learning model consisting of a two-stage structure of detector-classifier, and YOLOv5 was used as an object recognition model. For review analysis, we collected taster data with keywords for each taste using selenium. After analyzing morphemes using KoNLPy's Komoran library, TF-IDF was calculated. An SVM classifier model was used to classify categories according to taste.
 
-# 05 Architecture
 
-# 06 Flow
+# 05 Flow
+
+### 1. Liquor Recognition
+<img width="100%" alt="flow1" src="https://github.com/PicShare-GCU/PicShare/assets/49439405/72b409ea-629e-4c7e-a96c-a0a76b211ab1">
+
+### 2. Comment Analysis
+<img width="100%" alt="flow2" src="https://github.com/PicShare-GCU/PicShare/assets/49439405/13196e1c-367a-4416-ad3c-9fef774b23d8">
+
+### 3. Community
+<img width="100%" alt="flow3" src="https://github.com/PicShare-GCU/PicShare/assets/49439405/698e1067-24aa-4447-baa8-d96d9f0c7b2e">
+
+# 06 Member
+
+|Name|고창인|유지나|전효빈|
+|------|------|------|------|
+|E-mail|kci1761@naver.com|gnaryu@naver.com|im210312@naver.com|
+|Role|Liquor Recognition|Comment Analysis|Development Application|
