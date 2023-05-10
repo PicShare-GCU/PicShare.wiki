@@ -14,7 +14,7 @@ The popularity of hometending, which has now become a culture, can be seen throu
 
 
 # 02 Liquor imports size
-<img width="60%" height="50%" alt="주류수입규모" src="https://github.com/PicShare-GCU/PicShare/assets/49439405/802effa7-48e8-4cc7-bb95-7bc52a73bb5a">
+<img width="70%" height="50%" alt="주류수입규모" src="https://github.com/PicShare-GCU/PicShare/assets/49439405/802effa7-48e8-4cc7-bb95-7bc52a73bb5a">
 
 Whiskey imports surged in 2022, reaching the highest level in 15 years. According to the import and export trade statistics of the Korea Customs Service, the amount of whiskey imports increased by 52.2% compared to the previous year to $266.84 million. In addition, wine imports reached a record high of $581.28 million, up 3.8% from the previous year.
 
