@@ -4,8 +4,8 @@
 * [02 Motivatoin](https://github.com/PicShare-GCU/PicShare/wiki/PicShare#02-motivation)
 * [03 Goal](https://github.com/PicShare-GCU/PicShare/wiki/PicShare#03-goal)
 * [04 Introduction](https://github.com/PicShare-GCU/PicShare/wiki/PicShare#04-introduction)
-* [05 Architecture](https://github.com/PicShare-GCU/PicShare/wiki/PicShare#05-architecture)
-* [06 Flow](https://github.com/PicShare-GCU/PicShare/wiki/PicShare#06-flow)
+* [05 Flow](https://github.com/PicShare-GCU/PicShare/wiki/PicShare#05-flow)
+* [06 Member](https://github.com/PicShare-GCU/PicShare/wiki/PicShare#06-member)
 
 ## [Marketing](https://github.com/PicShare-GCU/PicShare/wiki/Marketing)
 * [01 Culture of Homsul](https://github.com/PicShare-GCU/PicShare/wiki/Marketing#01-culture-of-homsul)
