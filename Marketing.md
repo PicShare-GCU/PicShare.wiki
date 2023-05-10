@@ -1,20 +1,20 @@
 # 01 Culture of Homsul
-<img width="50%" height="40%" alt="homsul1" src="https://github.com/PicShare-GCU/PicShare/assets/49439405/8d88ffea-ea4b-44a8-bbe1-8724636b938d">
+<img width="40%" alt="homsul1" src="https://github.com/PicShare-GCU/PicShare/assets/49439405/8d88ffea-ea4b-44a8-bbe1-8724636b938d">
 
 As a result of the '2021 Liquor Drinking Q&A and Drinking Culture related Perception Survey', more than 70% of the total respondents preferred homsul. In the analysis of the amount of mentions of major SNS and online services, ‘homsul’ increased by 79.2% from the previous year to 5,692 as of 2021. During the same period, ‘honsul’ was also mentioned 26,445 times.
 
 Meanwhile, in 2021, aT(한국농수산식품유통공사) explained  "As leisure and daily life, which had been limited due to the COVID-19 crisis, were released, consumer sentiment for eating out was expected to rise again, but the homsul and honsul trend is expected to continue due to factors such as high dining out prices, preference for meals at home, and increased work from home. ".
 
-<img width="60%" height="50%" alt="homsul2" src="https://github.com/PicShare-GCU/PicShare/assets/49439405/257c1cb8-ed01-4458-b860-35b3d4d2664b">
+<img width="50%" height="50%" alt="homsul2" src="https://github.com/PicShare-GCU/PicShare/assets/49439405/257c1cb8-ed01-4458-b860-35b3d4d2664b">
 
-<img width="60%" height="50%" alt="homsul3" src="https://github.com/PicShare-GCU/PicShare/assets/49439405/c3c63a95-78c9-4686-887f-476ecc7e38cc">
+<img width="50%" height="50%" alt="homsul3" src="https://github.com/PicShare-GCU/PicShare/assets/49439405/c3c63a95-78c9-4686-887f-476ecc7e38cc">
 
 The popularity of hometending, which has now become a culture, can be seen through related contents. The YouTube channel ‘Suldeokhu’, which mainly uploads cocktail making videos, has 200,000 subscribers, and the 10-minute video introducing 74 cocktails posted on the channel has exceeded 2.5 million views. There are many channels related to cocktails and hometending, such as 'Men's Hobbies' and 'RiniBini', as well as 'Suldeokhu', and they are gaining popularity.
 
 
 
 # 02 Liquor imports size
-<img width="80%" height="50%" alt="주류수입규모" src="https://github.com/PicShare-GCU/PicShare/assets/49439405/802effa7-48e8-4cc7-bb95-7bc52a73bb5a">
+<img width="60%" height="50%" alt="주류수입규모" src="https://github.com/PicShare-GCU/PicShare/assets/49439405/802effa7-48e8-4cc7-bb95-7bc52a73bb5a">
 
 Whiskey imports surged in 2022, reaching the highest level in 15 years. According to the import and export trade statistics of the Korea Customs Service, the amount of whiskey imports increased by 52.2% compared to the previous year to $266.84 million. In addition, wine imports reached a record high of $581.28 million, up 3.8% from the previous year.
 
@@ -23,13 +23,13 @@ An official from E-Mart said, “Last year’s whiskey sales increased by 30% co
 
 
 # 03 Domestic Liquor Market Status
-<img width="90%" alt="주류시장1" src="https://github.com/PicShare-GCU/PicShare/assets/49439405/0c4b1c15-f345-430f-ae5f-4fb5bbbded37">
+<img width="80%" alt="주류시장1" src="https://github.com/PicShare-GCU/PicShare/assets/49439405/0c4b1c15-f345-430f-ae5f-4fb5bbbded37">
 
 The total liquor market size in 2021 was approximately KRW 8.83 trillion based on factory price, and soju and beer accounted for approximately 81.2%. Looking at the factory price in the graph, it maintained a continuous increase until 2015, then decreased continuously from 2016, and increased slightly again in 2021. 
 
 Compared to 2020, the overall liquor market increased by 0.4% based on the factory price, and the volume decreased by 3.6%, indicating a slight increase in total liquor consumption based on the factory price.
 
-<img width="70%" alt="주류시장2" src="https://github.com/PicShare-GCU/PicShare/assets/49439405/ee8c5372-f5c4-49c5-ba53-ceb130f99551">
+<img width="60%" alt="주류시장2" src="https://github.com/PicShare-GCU/PicShare/assets/49439405/ee8c5372-f5c4-49c5-ba53-ceb130f99551">
 
 Looking at the ‘Status of Changes in Domestic Sales by Liquor Item’, whiskey, which is often used in cocktails, increased by 0.05% compared to the previous year in 2021, and liqueur increased by 0.21%.
 
