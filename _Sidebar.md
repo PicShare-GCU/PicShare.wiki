@@ -16,3 +16,5 @@
 * [06 Target Customer](https://github.com/PicShare-GCU/PicShare/wiki/Marketing#06-target-customer)
 * [07 SWOT Analysis](https://github.com/PicShare-GCU/PicShare/wiki/Marketing#07-swot-analysis)
 * [08 Marketing Plan](https://github.com/PicShare-GCU/PicShare/wiki/Marketing#08-marketing-plan)
+
+# Guide & API
