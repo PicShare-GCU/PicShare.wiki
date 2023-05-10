@@ -6,7 +6,7 @@ This word implies two functions:
 > * The function to create a community and share your own cocktail recipe.
 
 # 02 Motivation
-Due to Covid-19, 'Homsul' and 'Honsul' have become a culture, and the heat has not cooled down until now. ‘Hometending’, where you enjoy cocktails at home, is also popular.
+Due to COVID-19, 'Homsul' and 'Honsul' have become a culture, and the heat has not cooled down until now. ‘Hometending’, where you enjoy cocktails at home, is also popular.
 
 According to this trend, the gift of high-end liquor is also increasing, but in the case of cocktail beginners who do not have liquor-related knowledge, there are cases where they do not know what kind of liquor they received as a gift. If the name of the drink is in the language of another country, they may be put in a situation where they cannot even search.
 
