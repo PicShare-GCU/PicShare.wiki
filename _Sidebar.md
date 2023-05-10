@@ -6,3 +6,13 @@
 * [04 Introduction](https://github.com/PicShare-GCU/PicShare/wiki/PicShare#04-introduction)
 * [05 Architecture](https://github.com/PicShare-GCU/PicShare/wiki/PicShare#05-architecture)
 * [06 Flow](https://github.com/PicShare-GCU/PicShare/wiki/PicShare#06-flow)
+
+## [Marketing](https://github.com/PicShare-GCU/PicShare/wiki/Marketing)
+* [01 Culture of Homsul](https://github.com/PicShare-GCU/PicShare/wiki/Marketing#01-culture-of-homsul)
+* [02 Liquor imports size](https://github.com/PicShare-GCU/PicShare/wiki/Marketing#02-liquor-imports-size)
+* [03 Domestic Liquor Market Status](https://github.com/PicShare-GCU/PicShare/wiki/Marketing#03-domestic-liquor-market-status)
+* [04 Related System](https://github.com/PicShare-GCU/PicShare/wiki/Marketing#04-related-system)
+* [05 Difference](https://github.com/PicShare-GCU/PicShare/wiki/Marketing#05-difference)
+* [06 Target Customer](https://github.com/PicShare-GCU/PicShare/wiki/Marketing#06-target-customer)
+* [07 SWOT Analysis](https://github.com/PicShare-GCU/PicShare/wiki/Marketing#07-swot-analysis)
+* [08 Marketing Plan](https://github.com/PicShare-GCU/PicShare/wiki/Marketing#08-marketing-plan)
