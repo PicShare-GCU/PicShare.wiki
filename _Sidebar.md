@@ -1,4 +1,5 @@
-### PicShare(https://github.com/PicShare-GCU/PicShare/wiki/PicShare)
+# Project Introduction
+## [PicShare](https://github.com/PicShare-GCU/PicShare/wiki/PicShare)
 * [01 Meaning of 'PicShare'](https://github.com/PicShare-GCU/PicShare/wiki/PicShare#01-meaning-of-picshare)
 * [02 Motivatoin](https://github.com/PicShare-GCU/PicShare/wiki/PicShare#02-motivation)
 * [03 Goal](https://github.com/PicShare-GCU/PicShare/wiki/PicShare#03-goal)
