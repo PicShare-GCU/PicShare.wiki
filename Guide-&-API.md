@@ -1,5 +1,6 @@
-# 1. Dataset
-## [Dataset link](https://aihub.or.kr/aihubdata/data/view.do?currMenu=115&topMenu=100&aihubDataSe=realm&dataSetSn=64)
+# Alcoholic beverages recognition
+## 1. Dataset
+### [Dataset link](https://aihub.or.kr/aihubdata/data/view.do?currMenu=115&topMenu=100&aihubDataSe=realm&dataSetSn=64)
 We used the liquor category of the product image dataset created by Lotte Information and Communication and released through AIhub.
 In the liquor category of this dataset, 496 alcohols are taken from 3 heights (0 degrees, 30 degrees, 60 degrees) and 24 angles. 
 It consists of a total of 71,424 images, including images taken at the same angle by listing several products.
@@ -10,7 +11,7 @@ We built a dataset using [imageFolder](https://pytorch.org/vision/main/generated
 - test dataset :
 In addition, for the test of the model, we built a test data set through crawling through the product name.
 
-# 2. Detection
+## 2. Detection
 
 We used YOLOv3.
 After detecting an object with a Bottle class using Yolo, we performed classification by croping it.
@@ -18,12 +19,12 @@ We thought that this would overcome the disadvantage of learning a dataset consi
 
 Alternatively, classification is also possible when the user does not detect an object by pressing a button.
 
-# 3. Classfication
+## 3. Classfication
 
 The efficientnet_b3 pre-trained model was used by transfer learning.
 The feature of the last classifier was changed to fit the dataset and used.
 We converted the trained model into TorchScript module so that it can be run on Android pytorch.
-(torch.jit.script(model))[https://pytorch.org/docs/stable/generated/torch.jit.script.html]
+[torch.jit.script(model)](https://pytorch.org/docs/stable/generated/torch.jit.script.html)
 
 resnet18 has a parameter of 11.7M
 The efficientnet_b3 has a parameter of 12.2M, and the performance of efficientnet_b3 is much better.
