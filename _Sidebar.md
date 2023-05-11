@@ -17,7 +17,7 @@
 * [07 SWOT Analysis](https://github.com/PicShare-GCU/PicShare/wiki/Marketing#07-swot-analysis)
 * [08 Marketing Plan](https://github.com/PicShare-GCU/PicShare/wiki/Marketing#08-marketing-plan)
 
-# Guide & API
+# [Guide & API](https://github.com/PicShare-GCU/PicShare/wiki/Guide-&-API)
 ## [Getting Start](https://github.com/PicShare-GCU/PicShare/wiki/Getting-Start)
 * [01 Installation](https://github.com/PicShare-GCU/PicShare/wiki/Getting-Start#01-installation)
 * [02 Clone](https://github.com/PicShare-GCU/PicShare/wiki/Getting-Start#02-clone-this-repository)
