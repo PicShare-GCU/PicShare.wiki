@@ -1,5 +1,7 @@
 
 # 01 Meaning of 'PicShare'
+<img width="30%" alt="image" src="https://github.com/PicShare-GCU/PicShare/assets/49439405/648e0d99-5882-4dd4-9489-383968f5a5c7">
+
 #### 'PicShare' is a compound word of 'picture' and 'share'.
 #### This word implies two functions: 
 > * The function to recognize liquor by taking a picture
