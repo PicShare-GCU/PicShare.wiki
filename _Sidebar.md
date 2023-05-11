@@ -35,4 +35,5 @@
   * [02 Community](https://github.com/PicShare-GCU/PicShare/wiki/API-of-application#02-community)
   * [03 Home](https://github.com/PicShare-GCU/PicShare/wiki/API-of-application#03-home)
 
-* ## [Liquor Recognition](https://github.com/PicShare-GCU/PicShare/wiki/Liquor-Recognition)
+* ## Liquor Recognition
+* ## Comment Analysis
