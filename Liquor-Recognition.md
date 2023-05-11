@@ -47,8 +47,9 @@ In addition, for the test of the model, we built a test data set through crawlin
 The feature of the last classifier was changed to fit the dataset and used.
 We converted the trained model into TorchScript module so that it can be run on Android pytorch.
 ```
-[torch.jit.script(model)](https://pytorch.org/docs/stable/generated/torch.jit.script.html)
+torch.jit.script(model)
 ```
+[torch.jit.script(model)](https://pytorch.org/docs/stable/generated/torch.jit.script.html)
 
 resnet18 has a parameter of 11.7M
 The efficientnet_b3 has a parameter of 12.2M, and the performance of efficientnet_b3 is much better.
