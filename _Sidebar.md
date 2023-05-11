@@ -21,3 +21,10 @@
 ## [Getting Start](https://github.com/PicShare-GCU/PicShare/wiki/Getting-Start)
 * [01 Installation](https://github.com/PicShare-GCU/PicShare/wiki/Getting-Start#01-installation)
 * [02 Clone](https://github.com/PicShare-GCU/PicShare/wiki/Getting-Start#02-clone-this-repository)
+
+## [Firebase Setting](https://github.com/PicShare-GCU/PicShare/wiki/Firebase-Setting)
+* [01 How to connect with Android Studio](https://github.com/PicShare-GCU/PicShare/wiki/Firebase-Setting#01-how-to-connect-firebase-with-android-studio)
+* [02 Authentication](https://github.com/PicShare-GCU/PicShare/wiki/Firebase-Setting#02-authentication)
+* [03 Realtime Database](https://github.com/PicShare-GCU/PicShare/wiki/Firebase-Setting#03-realtime-database)
+* [04 Cloud Firestore](https://github.com/PicShare-GCU/PicShare/wiki/Firebase-Setting#04-cloud-firestore)
+* [05 Storage](https://github.com/PicShare-GCU/PicShare/wiki/Firebase-Setting#05-storage)
