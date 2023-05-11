@@ -27,12 +27,15 @@ Our model has several advantages over classifier-based systems. It looks at the 
 ## How to load YOLO in Android
 We use YOLOv5s download weight file in [here](https://pytorch-mobile-demo-apps.s3.us-east-2.amazonaws.com/yolov5s.torchscript.ptl)
 
-### add this lines in gradle 
-### implementation 'org.pytorch:pytorch_android_lite:1.10.0'
-### implementation 'org.pytorch:pytorch_android_torchvision_lite:1.10.0'
-
-### mModule = LiteModuleLoader.load(MainActivity.assetFilePath(getApplicationContext(), "yolov5s.torchscript.ptl"));
-
+add this lines in gradle 
+```java
+implementation 'org.pytorch:pytorch_android_lite:1.10.0'
+implementation 'org.pytorch:pytorch_android_torchvision_lite:1.10.0'
+```
+load asset file using litemoduleloader 
+```java
+mModule = LiteModuleLoader.load(MainActivity.assetFilePath(getApplicationContext(), "yolov5s.torchscript.ptl"));
+```
 ## 2. Classfication
 -  [Dataset](https://aihub.or.kr/aihubdata/data/view.do?currMenu=115&topMenu=100&aihubDataSe=realm&dataSetSn=64):
 We used the liquor category of the product image dataset created by Lotte Information and Communication and released through AIhub.
