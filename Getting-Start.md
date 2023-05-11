@@ -1,4 +1,4 @@
-# 01 First Installation
+# 01 Installation
 #### Before running the project, you must first install the following:
 > * [Java JDK](https://www.oracle.com/java/)
 > * [Android Studio](https://developer.android.com/?hl=ko)
