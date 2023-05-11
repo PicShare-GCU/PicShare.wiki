@@ -46,7 +46,9 @@ In addition, for the test of the model, we built a test data set through crawlin
 -  training :The [efficientnet_b3](https://pytorch.org/vision/main/models/generated/torchvision.models.efficientnet_b3.html) pre-trained model was used by transfer learning.
 The feature of the last classifier was changed to fit the dataset and used.
 We converted the trained model into TorchScript module so that it can be run on Android pytorch.
+```
 [torch.jit.script(model)](https://pytorch.org/docs/stable/generated/torch.jit.script.html)
+```
 
 resnet18 has a parameter of 11.7M
 The efficientnet_b3 has a parameter of 12.2M, and the performance of efficientnet_b3 is much better.
