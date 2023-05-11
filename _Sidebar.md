@@ -32,4 +32,4 @@
 # API
 * ## [Application](https://github.com/PicShare-GCU/PicShare/wiki/Application)
 * ## [Liquor Recognition](https://github.com/PicShare-GCU/PicShare/wiki/Liquor-Recognition)
-* ## Comment Analysis
+* ## [Comment Analysis](https://github.com/PicShare-GCU/PicShare/wiki/Comment-Analysis)
