@@ -18,6 +18,6 @@
 * [08 Marketing Plan](https://github.com/PicShare-GCU/PicShare/wiki/Marketing#08-marketing-plan)
 
 # Guide & API
-## [Installation](https://github.com/PicShare-GCU/PicShare/wiki/Installation)
-* [01 First Installation](https://github.com/PicShare-GCU/PicShare/wiki/Installation#01-first-installation)
+## [Getting Start](https://github.com/PicShare-GCU/PicShare/wiki/Getting-Start)
+* [01 Installation](https://github.com/PicShare-GCU/PicShare/wiki/Getting-Start#01-installation)
 * [02 Clone](https://github.com/PicShare-GCU/PicShare/wiki/Installation#02-clone-this-repository)
