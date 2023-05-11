@@ -44,19 +44,19 @@ As above, there were liquor recognition apps and cocktail recipe recommendation 
 
 ### 1. Recognizes various types of liquor
 
-> It does not recognize only one type, but recognizes various types of alcoholic beverages such as whiskey, beer, and soju, and then provides information on the alcoholic beverage as well as cocktail recipes using that alcoholic beverage.
+> #### It does not recognize only one type, but recognizes various types of alcoholic beverages such as whiskey, beer, and soju, and then provides information on the alcoholic beverage as well as cocktail recipes using that alcoholic beverage.
 
 ### 2. Share your personal cocktail recipe
 
-> While existing cocktail recipe apps unilaterally provided standardized recipes, our app provides a community space where users can share and comment on each other's recipes.
+> #### While existing cocktail recipe apps unilaterally provided standardized recipes, our app provides a community space where users can share and comment on each other's recipes.
 
 ### 3. Taste guess through comment analysis
 
-> There is a comment analysis function. If user B leaves a comment about the taste of user A's cocktail recipe, the program automatically classifies the cocktail into a taste category such as "Sweet, Sour, Dry" through this analysis. If so, other users who have not yet made and tasted user A's cocktail can infer the taste by looking at the category that resulted from the analysis.
+> #### There is a comment analysis function. If user B leaves a comment about the taste of user A's cocktail recipe, the program automatically classifies the cocktail into a taste category such as "Sweet, Sour, Dry" through this analysis. If so, other users who have not yet made and tasted user A's cocktail can infer the taste by looking at the category that resulted from the analysis.
 
 
 # 06 Target Customer
-Adult men and women interested in cocktail 🍸
+#### Adult men and women interested in cocktail 🍸
 
 # 07 SWOT Analysis
 ![](https://github.com/gnryu/Cockmate/blob/main/readme/SWOT.PNG)
@@ -65,14 +65,14 @@ Adult men and women interested in cocktail 🍸
 ![](https://github.com/gnryu/Cockmate/blob/main/readme/mp.PNG)
 
 ## References
-* 마크로밀엠브레인 트렌드 모니터, ‘2021 주류 음용 Q&A 및 음주 문화 관련 인식 조사’
+> * 마크로밀엠브레인 트렌드 모니터, ‘2021 주류 음용 Q&A 및 음주 문화 관련 인식 조사’
 
-* 한국농수산식품유통공사, ‘2021년 주류 시장 트렌드 보고서’
+> * 한국농수산식품유통공사, ‘2021년 주류 시장 트렌드 보고서’
 
-* 한국농수산식품유통공사, ‘2022년 주류 시장 트렌드 보고서’
+> * 한국농수산식품유통공사, ‘2022년 주류 시장 트렌드 보고서’
 
-* 관세청, 수출입무역통계
+>  * 관세청, 수출입무역통계
 
-* 홍지상, 농민신문, “수입 주류에 빠진 MZ. 위스키 수입액 15년만 최대”, 2023.02.24., https://www.nongmin.com/article/20230224500144
+>  * 홍지상, 농민신문, “수입 주류에 빠진 MZ. 위스키 수입액 15년만 최대”, 2023.02.24., https://www.nongmin.com/article/20230224500144
 
-* 식품의약품안전처, ‘주류 품목별 국내판매액 변동현황’, 2022.10.17.
+>  * 식품의약품안전처, ‘주류 품목별 국내판매액 변동현황’, 2022.10.17.
