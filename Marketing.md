@@ -56,7 +56,7 @@ As above, there were liquor recognition apps and cocktail recipe recommendation 
 
 
 # 06 Target Customer
-#### Adult men and women interested in cocktail 🍸
+### Adult men and women interested in cocktail 🍸
 
 # 07 SWOT Analysis
 ![](https://github.com/gnryu/Cockmate/blob/main/readme/SWOT.PNG)
