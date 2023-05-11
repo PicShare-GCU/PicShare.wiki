@@ -17,7 +17,7 @@
   * [07 SWOT Analysis](https://github.com/PicShare-GCU/PicShare/wiki/Marketing#07-swot-analysis)
   * [08 Marketing Plan](https://github.com/PicShare-GCU/PicShare/wiki/Marketing#08-marketing-plan)
 
-# [Guide](https://github.com/PicShare-GCU/PicShare/wiki/Guide-&-API)
+# Guide
 * ## [Getting Start](https://github.com/PicShare-GCU/PicShare/wiki/Getting-Start)
   * [01 Installation](https://github.com/PicShare-GCU/PicShare/wiki/Getting-Start#01-installation)
   * [02 Clone](https://github.com/PicShare-GCU/PicShare/wiki/Getting-Start#02-clone-this-repository)
@@ -35,4 +35,4 @@
   * [02 Community](https://github.com/PicShare-GCU/PicShare/wiki/API-of-application#02-community)
   * [03 Home](https://github.com/PicShare-GCU/PicShare/wiki/API-of-application#03-home)
 
-* ## 
+* ## [Liquor Recognition](https://github.com/PicShare-GCU/PicShare/wiki/Liquor-Recognition)
