@@ -1,6 +1,6 @@
 
 # 01 Meaning of 'PicShare'
-<img width="30%" alt="image" src="https://github.com/PicShare-GCU/PicShare/assets/49439405/648e0d99-5882-4dd4-9489-383968f5a5c7">
+   <img width="30%" alt="image" src="https://github.com/PicShare-GCU/PicShare/assets/49439405/648e0d99-5882-4dd4-9489-383968f5a5c7">
 
 #### 'PicShare' is a compound word of 'picture' and 'share'.
 #### This word implies two functions: 
@@ -18,11 +18,11 @@ In short, people don't know the various cocktail recipes. For these reasons, the
 
 So, we wanted to create an application where you can easily find the liquor you want to know about and share recipes for various cocktails.
 
-######  _(Homsul: liquor drunk at home)_
-
-###### _(Honsul: drinking liquor alone)_
-
-###### _(Hometending: Home + Bartending)_
+> _(Homsul: liquor drunk at home)_
+> 
+> _(Honsul: drinking liquor alone)_
+>
+> _(Hometending: Home + Bartending)_
 
 # 03 Goal
  1. Lowering the barriers to entry into cocktails
