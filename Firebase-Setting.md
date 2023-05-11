@@ -172,5 +172,33 @@ dependencies {
  <uses-permission android:name="android.permission.INTERNET" />
  ```
 
+# 02 Authentication
+
+* ### Click Sign-in method. And enable "Email/Passwaor" and "Google"
+
+  > <img width="50%" alt="image" src="https://github.com/PicShare-GCU/PicShare/assets/49439405/743a3105-1b69-4027-9a95-9471b19a5628">
+
+  > <img width="50%" alt="image" src="https://github.com/PicShare-GCU/PicShare/assets/49439405/9be7f442-3eca-48df-afb9-01301b586c5c">
+
+# 03 Realtime Database
+It is used to store member registration information.
+
+* ### Modifying the rule as follows
+
+  > <img width="40%" alt="image" src="https://github.com/PicShare-GCU/PicShare/assets/49439405/05176956-63cc-474e-9c27-d2fc0c1edfb2">
+
+# 04 Cloud Firestore
+It is used to store each information of login, post, and comment.
+
+* ### Modifying the rule as follows
+
+  > <img width="40%" alt="image" src="https://github.com/PicShare-GCU/PicShare/assets/49439405/5e4c5d45-b332-4db2-baef-02846a925a5c">
+
+# 05 Storage
+Used to store images.
+
+* ### Modifying the rule as follows
+
+  > <img width="40%" alt="image" src="https://github.com/PicShare-GCU/PicShare/assets/49439405/998dddb6-839a-43d4-a5c0-322d5772e094">
 
 
