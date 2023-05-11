@@ -40,24 +40,26 @@
 
   * Write the code like below.
  
- > ``` 
- > buildscript {
- >     repositories {
- >         google()
- >         mavenCentral()
- >     }
- >     dependencies {
- >         classpath 'com.google.gms:google-services:4.3.14'
- >     }
- > }
- > plugins {
- >     id 'com.android.application' version '7.1.3' apply false
->     id 'com.android.library' version '7.1.3' apply false
- > }
- > task clean(type: Delete) {
- >     delete rootProject.buildDir
-> }
- > ```
+``` 
+buildscript {
+    repositories {
+        google()
+        mavenCentral()
+    }
+    dependencies {
+        classpath 'com.google.gms:google-services:4.3.14'
+    }
+}
+
+plugins {
+    id 'com.android.application' version '7.1.3' apply false
+    id 'com.android.library' version '7.1.3' apply false
+}
+
+task clean(type: Delete) {
+    delete rootProject.buildDir
+}
+```
   *
     * Click Sync Now
       > <img width="70%" alt="image" src="https://github.com/PicShare-GCU/PicShare/assets/49439405/2b03ea18-77ae-45b4-9350-c607006d402f">
@@ -67,82 +69,108 @@
 
     * Write the code like below.
 
-> ```
-> plugins {
->     id 'com.android.application'
->     //id 'com.google.gms.google-services'
-> }
-> android {
->     compileSdk 32
->     defaultConfig {
->         applicationId "com.example.cockmate"
->         minSdk 21
->         targetSdk 32
->         versionCode 1
->         versionName "1.0"
->         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
->         multiDexEnabled true
->     }
->     buildFeatures {
->         viewBinding = true
->     }
->     buildTypes {
->         release {
->             minifyEnabled false
->             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
->         }
->     }
->     compileOptions {
->         sourceCompatibility JavaVersion.VERSION_1_8
->         targetCompatibility JavaVersion.VERSION_1_8
->     }
-> }
-> apply plugin: 'com.google.gms.google-services'
-> dependencies {
->     implementation platform('com.google.firebase:firebase-bom:31.0.1')
->     implementation 'com.google.firebase:firebase-analytics'
->     implementation 'com.google.firebase:firebase-auth-ktx'
->     implementation 'com.google.android.gms:play-services-auth:20.3.0'
->     implementation 'androidx.multidex:multidex:2.0.1'
->     implementation 'androidx.recyclerview:recyclerview:1.2.1'
->     implementation 'androidx.appcompat:appcompat:1.5.1'
->     implementation 'com.google.android.material:material:1.7.0'
->     implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
->     implementation 'com.google.firebase:firebase-database:20.0.0'
->     implementation 'com.google.firebase:firebase-firestore:24.4.0'
->     testImplementation 'junit:junit:4.13.2'
->     androidTestImplementation 'androidx.test.ext:junit:1.1.3'
->     androidTestImplementation 'androidx.test.espresso:espresso-core:3.4.0'
->     implementation 'com.google.firebase:firebase-storage:20.1.0'
->     // 리사이클러뷰
->     implementation 'androidx.recyclerview:recyclerview:1.0.0'
->     implementation "androidx.recyclerview:recyclerview:1.1.0"
->     // glide 라이브러리
->     implementation 'com.github.bumptech.glide:glide:4.11.0'
->     annotationProcessor 'com.github.bumptech.glide:compiler:4.11.0'
->     implementation 'com.google.firebase:firebase-auth:21.1.0'
->     implementation 'androidx.swiperefreshlayout:swiperefreshlayout:1.1.0'
->     implementation 'androidx.preference:preference:1.2.0'
->     implementation 'androidx.preference:preference-ktx:1.2.0'
->     implementation 'androidx.lifecycle:lifecycle-viewmodel-ktx:2.5.1'
->     // camera
->     implementation fileTree(dir: "libs", include: ["*.jar"])
->     def camerax_version = "1.0.0-alpha05"
->     implementation "androidx.camera:camera-core:$camerax_version"
->     implementation "androidx.camera:camera-camera2:$camerax_version"
->     // pytorch
->     implementation 'org.pytorch:pytorch_android_lite:1.10.0'
->     implementation 'org.pytorch:pytorch_android_torchvision_lite:1.10.0'
->     // komoran - 형태소 분석
->     implementation('com.github.shin285:KOMORAN:3.3.4') {
->         exclude group: 'com.github.shineware', module: 'commons'
->         exclude group: 'com.github.shineware', module: 'aho-corasick'
->     }
->     // onnxruntime
->     implementation 'com.microsoft.onnxruntime:onnxruntime-android:latest.release'
-> }
-> ```
+```
+plugins {
+    id 'com.android.application'
+    //id 'com.google.gms.google-services'
+}
+
+android {
+    compileSdk 32
+
+    defaultConfig {
+        applicationId "com.example.cockmate"
+        minSdk 21
+        targetSdk 32
+        versionCode 1
+        versionName "1.0"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+
+        multiDexEnabled true
+    }
+
+    buildFeatures {
+        viewBinding = true
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+apply plugin: 'com.google.gms.google-services'
+
+dependencies {
+
+    implementation platform('com.google.firebase:firebase-bom:31.0.1')
+    implementation 'com.google.firebase:firebase-analytics'
+    implementation 'com.google.firebase:firebase-auth-ktx'
+    implementation 'com.google.android.gms:play-services-auth:20.3.0'
+    implementation 'androidx.multidex:multidex:2.0.1'
+    implementation 'androidx.recyclerview:recyclerview:1.2.1'
+
+    implementation 'androidx.appcompat:appcompat:1.5.1'
+    implementation 'com.google.android.material:material:1.7.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+    implementation 'com.google.firebase:firebase-database:20.0.0'
+    implementation 'com.google.firebase:firebase-firestore:24.4.0'
+    testImplementation 'junit:junit:4.13.2'
+    androidTestImplementation 'androidx.test.ext:junit:1.1.3'
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.4.0'
+
+    implementation 'com.google.firebase:firebase-storage:20.1.0'
+
+    // 리사이클러뷰
+    implementation 'androidx.recyclerview:recyclerview:1.0.0'
+    implementation "androidx.recyclerview:recyclerview:1.1.0"
+
+    // glide 라이브러리
+    implementation 'com.github.bumptech.glide:glide:4.11.0'
+    annotationProcessor 'com.github.bumptech.glide:compiler:4.11.0'
+
+    implementation 'com.google.firebase:firebase-auth:21.1.0'
+
+    implementation 'androidx.swiperefreshlayout:swiperefreshlayout:1.1.0'
+
+    implementation 'androidx.preference:preference:1.2.0'
+    implementation 'androidx.preference:preference-ktx:1.2.0'
+    implementation 'androidx.lifecycle:lifecycle-viewmodel-ktx:2.5.1'
+
+    // camera
+    implementation fileTree(dir: "libs", include: ["*.jar"])
+    def camerax_version = "1.0.0-alpha05"
+    implementation "androidx.camera:camera-core:$camerax_version"
+    implementation "androidx.camera:camera-camera2:$camerax_version"
+    // pytorch
+    implementation 'org.pytorch:pytorch_android_lite:1.10.0'
+    implementation 'org.pytorch:pytorch_android_torchvision_lite:1.10.0'
+
+    // komoran - 형태소 분석
+    implementation('com.github.shin285:KOMORAN:3.3.4') {
+        exclude group: 'com.github.shineware', module: 'commons'
+        exclude group: 'com.github.shineware', module: 'aho-corasick'
+    }
+
+    // onnxruntime
+    implementation 'com.microsoft.onnxruntime:onnxruntime-android:latest.release'
+
+}
+```
   *
     * Click Sync Now
+
+    * Add internet permission to manifest.
+ ```
+ <uses-permission android:name="android.permission.INTERNET" />
+ ```
+
 
 
