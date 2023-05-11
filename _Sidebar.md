@@ -20,4 +20,4 @@
 # Guide & API
 ## [Getting Start](https://github.com/PicShare-GCU/PicShare/wiki/Getting-Start)
 * [01 Installation](https://github.com/PicShare-GCU/PicShare/wiki/Getting-Start#01-installation)
-* [02 Clone](https://github.com/PicShare-GCU/PicShare/wiki/Installation#02-clone-this-repository)
+* [02 Clone](https://github.com/PicShare-GCU/PicShare/wiki/Getting-Start#02-clone-this-repository)
