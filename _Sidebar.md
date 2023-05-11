@@ -17,7 +17,7 @@
   * [07 SWOT Analysis](https://github.com/PicShare-GCU/PicShare/wiki/Marketing#07-swot-analysis)
   * [08 Marketing Plan](https://github.com/PicShare-GCU/PicShare/wiki/Marketing#08-marketing-plan)
 
-# [Guide & API](https://github.com/PicShare-GCU/PicShare/wiki/Guide-&-API)
+# [Guide](https://github.com/PicShare-GCU/PicShare/wiki/Guide-&-API)
 * ## [Getting Start](https://github.com/PicShare-GCU/PicShare/wiki/Getting-Start)
   * [01 Installation](https://github.com/PicShare-GCU/PicShare/wiki/Getting-Start#01-installation)
   * [02 Clone](https://github.com/PicShare-GCU/PicShare/wiki/Getting-Start#02-clone-this-repository)
@@ -28,3 +28,11 @@
   * [03 Realtime Database](https://github.com/PicShare-GCU/PicShare/wiki/Firebase-Setting#03-realtime-database)
   * [04 Cloud Firestore](https://github.com/PicShare-GCU/PicShare/wiki/Firebase-Setting#04-cloud-firestore)
   * [05 Storage](https://github.com/PicShare-GCU/PicShare/wiki/Firebase-Setting#05-storage)
+
+# API
+* ## [Application](https://github.com/PicShare-GCU/PicShare/wiki/API-of-application)
+  * [01 Information](https://github.com/PicShare-GCU/PicShare/wiki/API-of-application#01-information)
+  * [02 Community](https://github.com/PicShare-GCU/PicShare/wiki/API-of-application#02-community)
+  * [03 Home](https://github.com/PicShare-GCU/PicShare/wiki/API-of-application#03-home)
+
+* ## 
