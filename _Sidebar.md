@@ -30,6 +30,6 @@
   * [05 Storage](https://github.com/PicShare-GCU/PicShare/wiki/Firebase-Setting#05-storage)
 
 # API
-* ## Application
-* ## Liquor Recognition
+* ## [Application](https://github.com/PicShare-GCU/PicShare/wiki/Application)
+* ## [Liquor Recognition](https://github.com/PicShare-GCU/PicShare/wiki/Liquor-Recognition)
 * ## Comment Analysis
