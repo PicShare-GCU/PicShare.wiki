@@ -32,13 +32,7 @@
 # API
 * ## [Application](https://github.com/PicShare-GCU/PicShare/wiki/Application)
   * [01 Information](https://github.com/PicShare-GCU/PicShare/wiki/Application#01-information)
-    * [JoinActivity.java](https://github.com/PicShare-GCU/PicShare/wiki/Application#joinactivityjava)
-    * [LoginActivity.java](https://github.com/PicShare-GCU/PicShare/wiki/Application#loginactivityjava)
   * [02 Community](https://github.com/PicShare-GCU/PicShare/wiki/Application#02-community)
-    * [BoardActivity.java](https://github.com/PicShare-GCU/PicShare/wiki/Application#boardactivityjava)
-    * [MyRecyclerAdapter.java](https://github.com/PicShare-GCU/PicShare/wiki/Application#myrecycleradapterjava)
-    * [PostActivity.java](https://github.com/PicShare-GCU/PicShare/wiki/Application#postactivityjava)
-    * [DetailActivity.java](https://github.com/PicShare-GCU/PicShare/wiki/Application#detailactivityjava)
   * [03 Home](https://github.com/PicShare-GCU/PicShare/wiki/Application#03-home)
 * ## [Liquor Recognition](https://github.com/PicShare-GCU/PicShare/wiki/Liquor-Recognition)
 * ## [Comment Analysis](https://github.com/PicShare-GCU/PicShare/wiki/Comment-Analysis)
