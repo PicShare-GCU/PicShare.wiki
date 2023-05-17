@@ -49,8 +49,6 @@ If you log out, will be returned to the first screen.
 
 # 02 Community
 
-<img width="90%" alt="image" src="https://github.com/PicShare-GCU/PicShare/assets/49439405/33d1ed5e-7fac-4aaa-91a3-b70d99edc1fa">
-
 ## BoardActivity.java
 
 <img width="25%" alt="image" src="https://github.com/PicShare-GCU/PicShare/assets/49439405/82528c46-fa08-4f91-8c72-cbc797427d89">
@@ -61,7 +59,15 @@ If you log out, will be returned to the first screen.
 * ### private void EventChangeListener()
   * Sort and load posts saved in firestore in order of latest, and save the loaded data in `BoardModel`. 
 
+  > ```java
+  > db.collection("Main_Board").orderBy("Date", Query.Direction.DESCENDING)
+  >                 .get()
+  >                 .addOnSuccessListener(new OnSuccessListener<QuerySnapshot>() {                  
+  > ```
+
   * Passing this `BoardModel` to the recyclerview adapter(`MyRecyclerAdapter`).
+  * Parameter : None
+  * Return : None
 
 * ### BoardModel
 
@@ -79,13 +85,43 @@ If you log out, will be returned to the first screen.
     |`boardAlcol`(String)|The name of the liquor used in the cocktail recipe in the post|
     |`boardWrittenUserID`(String)|Unique ID of the user who wrote the post|
 
-* ### MyRecyclerAdapter
-  * Create the item view layout of the recycler view. Here, the post's photo, title, category, and date are displayed.
-  * Use adapters to efficiently reuse item view objects.
-  * When implementing an adapter, you must override three key methods:
-    * **`onCreateViewHolder()`** : The recycler view calls this method whenever it needs to create a new view holder. This method creates a view object using the item view layout. Then, the view object is put into the newly created view holder object and returned.
-    * **`onBindViewHolder()`** : A recycler view calls this method when it connects a view holder with data.
-    * **`getItemCount()`** : Returns the number of items managed by the adapter. This method is used when the recycler view needs to know the number of items managed by the adapter.
+## MyRecyclerAdapter.java
+  Create the item view layout of the recycler view. Here, the post's photo, title, category, and date are displayed.
+  Use adapters to efficiently reuse item view objects.
+  When implementing an adapter, you must override three key methods:
+  
+* ### onCreateViewHolder()
+  The recycler view calls this method whenever it needs to create a new view holder. This method creates a view object using the item view layout. Then, the view object is put into the newly created view holder object and returned.
+
+* ### onBindViewHolder()
+  A recycler view calls this method when it connects a view holder with data.
+
+* ### getItemCount()
+  Returns the number of items managed by the adapter. This method is used when the recycler view needs to know the number of items managed by the adapter.
+
+> ### Basic Form
+> ```java
+> class 어댑터 extends RecyclerView.Adapter<사용할 뷰홀더 지정> {}
+> public class Adapter extends RecyclerView.Adapter {
+> 
+>     @NonNull
+>     @Override
+>     public Holder onCreateViewHolder(@NonNull ViewGroup parent, int viewType) {
+>         return null;
+>     }
+> 
+>     @Override
+>     public void onBindViewHolder(@NonNull RecyclerView.ViewHolder holder, int position) {
+> 
+>     }
+> 
+>     @Override
+>     public int getItemCount() {
+>         return 0;
+>     }
+> }
+> ```
+
 
 ## PostActivity.java
 
@@ -98,20 +134,76 @@ When a user writes about a cocktail recipe, he  must write the title, content of
 
 And the user has to select which category his recipe belongs to and upload a representative picture.
 
+Information of posts written in this way is stored in firestore of Firebase.
+
 * ### public void SelectCategory()
-  * A function to help select a category. If a category is selected, the category is stored in the `postCategory` variable.
+  A function to help select a category. If a category is selected, the category is stored in the `postCategory` variable.
+  * Parameter : None
+  * Return : None
 
 * ### private String getTime()
-  * Get the current time in "yyyy-MM-dd hh:mm" format.
+  Get the current time in "yyyy-MM-dd hh:mm" format.
+  * Parameter : None
   * Return : realDate (String)
 
 * ### public void loadName()
-  * Get name data with ID equal to unique ID of currently logged in user from Firebase's Reacttime Database
+  Get name data with ID equal to unique ID of currently logged in user from Firebase's Reacttime Database
   > Pass the name data to the `savaData()` function using SharedPreferences.
+  * Parameter : None
+  * Return : None
 
 * ### public void saveData()
-  * Store user-created post information in Firebase's firestore using HashMap.
+  Store user-created post information in Firebase's firestore using HashMap.
+  * Parameter : None
+  * Return : None
 
+## DetailActivity.java
+
+<img width="25%" alt="image" src="https://github.com/PicShare-GCU/PicShare/assets/49439405/91292e8c-2f88-420f-9370-6ffc96cddbd1">
+
+**This is the screen that is displayed when you click a post that has been created.**
+
+When you click a post, the information of the post (`item`) is loaded from the `BoardModel` through `MyRecyclerAdapter.java`. And this post information is passed to `DetailActivity.java` through intent and connected with layout.
+
+**You can comment on each post.** The comment button is activated only when there is text in the comment window, and the comment information (`CommentModel`) is saved in Firebase's firestore.
+
+And at the same time as pressing the comment button, **'favor category' analysis of the comment starts**, and the result is also saved in Firebase.
+
+* ### CommentModel
+
+  * |variable|function|
+    |---|---|
+    |`commentBoardId`(String)|Unique ID of the post on which the comment was made|
+    |`commentUserName`(String)|Nickname of the user who wrote the comment|
+    |`commentContent`(String)|Content of comment|
+    |`commentDate`(long)|Time the comment was made|
+    |`commentRealDate`(String)|Date and time the comment was made ("yyyy-MM-dd hh:mm" format)|
+    |`commentFavorCategory`(String)|Result after analyzing 'Favor Category' of comments|
+
+
+
+* ### public void saveCommentData()
+  CommentButton is activated only when there is a text in EditText, and when CommentButton is pressed, comment information is saved in Firebase through HashMap.
+
+  If you are not logged in, you cannot post comments.
+  * Parameter : None
+  * Return : None
+
+* ### public void makeCommentRecyclerview()
+  Among the post data stored in Firebase, find the data that matches the unique ID of the clicked post and retrieve the comment information.
+  
+  At this time, it is loaded by sorting by date. Then, the loaded comment information is passed to CommentAdapter and a recycler view is set.
+  * Parameter : None
+  * Return : None
 
 
 # 03 Home
+
+<img width="80%" alt="image" src="https://github.com/PicShare-GCU/PicShare/assets/49439405/0b3672d5-7057-4076-8646-a3d4d7a15ebe">
+
+How to use the application is written on the home screen, and pressing the brown button below turns the camera on.
+
+If the user matches the liquor he wants to know to the bottle shape guideline in the camera, a yellow box will appear when the liquor is detected.
+
+At this time, if you press the classifier button at the bottom right, the name of the liquor and the button to go to the recipe are displayed.
+
