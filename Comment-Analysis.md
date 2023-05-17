@@ -102,9 +102,12 @@ Comment Analysis
 ### 사용한 모델
 - **SVM classifier**
   <p>
-  Decision Tree Classifier, KNN, Navie Bayes와 비교해봤을 때 SVM을 사용하는 것이 accuracy 0.74로 가장 높은 정확도를 보였다.
+  Decision Tree Classifier, KNN, Navie Bayes와 비교해봤을 때 SVM을 사용하는 것이 accuracy 0.74로 가장 높은 정확도를 보였다.<br/><br/>
   
-  ![accuracy1](https://file.notion.so/f/s/0c0a78c0-ac59-4d6f-ba22-050c1dd54de8/Untitled.png?id=bf849402-b402-45fb-ba79-bf7aea023069&table=block&spaceId=5d290201-3160-4cbb-be1b-7c66d31594ea&expirationTimestamp=1684387594946&signature=E_9VolRWp-vhFQhUXX9VPhv_mcpZlJifLPgVDIo3Ick&downloadName=Untitled.png)
+  <img width="407" alt="accuracy1" src="https://github.com/PicShare-GCU/PicShare/assets/88196972/3889dc35-7c3b-4750-8a40-78ef55e41853">
+
+  <img width="418" alt="accuracy2" src="https://github.com/PicShare-GCU/PicShare/assets/88196972/6c1fcd07-497d-41ef-9014-80c399e989c8">
+
 
   - SVM은 다양한 데이터 분포에서도 잘 작동하는 분류기법으로 정확도 측면에서 다른 분류기법들보다 우수한 결과를 가져온다.
   - bitter로는 잘 분류되지만, sour와 sweet 분류의 정확도는 높지 않다. 이는 ‘새콤달콤’ 처럼 두 맛을 모두 포함하는 단어 때문으로 추후에 개선해야 하는 문제이다.
