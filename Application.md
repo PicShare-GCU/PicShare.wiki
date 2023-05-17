@@ -183,7 +183,7 @@ And at the same time as pressing the comment button, **'favor category' analysis
 
 
 * ### public void saveCommentData()
-  CommentButton is activated only when there is a text in EditText, and when CommentButton is pressed, comment information is saved in Firebase through HashMap.
+  `CommentButton` is activated only when there is a text in EditText, and when `CommentButton` is pressed, comment information is saved in Firebase through HashMap.
 
   If you are not logged in, you cannot post comments.
   * Parameter : None
@@ -192,7 +192,7 @@ And at the same time as pressing the comment button, **'favor category' analysis
 * ### public void makeCommentRecyclerview()
   Among the post data stored in Firebase, find the data that matches the unique ID of the clicked post and retrieve the comment information.
   
-  At this time, it is loaded by sorting by date. Then, the loaded comment information is passed to CommentAdapter and a recycler view is set.
+  At this time, it is loaded by sorting by date. Then, the loaded comment information is passed to `CommentAdapter` and a recyclerview is set.
   * Parameter : None
   * Return : None
 
