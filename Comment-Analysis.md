@@ -144,3 +144,8 @@ ONNX를 사용하여 안드로이드 앱에 scikit learn 모델을 배포하였�
      ```groovy
      implementation 'com.github.shin285:KOMORAN:3.3.4'
     ```
+
+
+# Appendix
+
+### 폴더 description
