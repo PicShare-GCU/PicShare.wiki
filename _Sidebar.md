@@ -13,9 +13,8 @@
   * [03 Domestic Liquor Market Status](https://github.com/PicShare-GCU/PicShare/wiki/Marketing#03-domestic-liquor-market-status)
   * [04 Related System](https://github.com/PicShare-GCU/PicShare/wiki/Marketing#04-related-system)
   * [05 Difference](https://github.com/PicShare-GCU/PicShare/wiki/Marketing#05-difference)
-  * [06 Target Customer](https://github.com/PicShare-GCU/PicShare/wiki/Marketing#06-target-customer)
-  * [07 SWOT Analysis](https://github.com/PicShare-GCU/PicShare/wiki/Marketing#07-swot-analysis)
-  * [08 Marketing Plan](https://github.com/PicShare-GCU/PicShare/wiki/Marketing#08-marketing-plan)
+  * [06 3C](https://github.com/PicShare-GCU/PicShare/wiki/Marketing#06-3c)
+
 
 # Guide
 * ## [Getting Start](https://github.com/PicShare-GCU/PicShare/wiki/Getting-Start)
