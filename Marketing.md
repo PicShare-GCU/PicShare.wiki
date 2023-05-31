@@ -54,15 +54,35 @@ As above, there were liquor recognition apps and cocktail recipe recommendation 
 
 > #### There is a comment analysis function. If user B leaves a comment about the taste of user A's cocktail recipe, the program automatically classifies the cocktail into a taste category such as "Sweet, Sour, Dry" through this analysis. If so, other users who have not yet made and tasted user A's cocktail can infer the taste by looking at the category that resulted from the analysis.
 
+# 06 3C
+## Customer
+1. Cocktail Beginner
+2. Person who enjoys homesul
+3. Person who enjoys hometending
 
-# 06 Target Customer
-### Adult men and women interested in cocktail 🍸
+## Company
+<img width="80%" alt="image" src="https://github.com/PicShare-GCU/PicShare/assets/49439405/a79a6233-5ef2-4957-9422-903fcba0de86">
 
-# 07 SWOT Analysis
-![](https://github.com/gnryu/Cockmate/blob/main/readme/SWOT.PNG)
 
-# 08 Marketing Plan
-![](https://github.com/gnryu/Cockmate/blob/main/readme/mp.PNG)
+<img width="80%" alt="image" src="https://github.com/PicShare-GCU/PicShare/assets/49439405/cf6568c9-59fc-470e-be94-61c2f0e791b7">
+
+## Competitor
+1. VIVINO
+    > * Scan a wine label, and get information about the wine
+    > * Pairing food for wine
+    > * Buy wine
+    > * Limited to wine
+
+2. Whizzky
+    > * Scan a bottle whiskey, and get the information
+    > * Save your favorite whiskey
+    > * Limited to whiskey
+
+3. MIXEL
+    > * Create and share recipes
+    > * Just show cocktail recipes
+
+
 
 ## References
 > * 마크로밀엠브레인 트렌드 모니터, ‘2021 주류 음용 Q&A 및 음주 문화 관련 인식 조사’
