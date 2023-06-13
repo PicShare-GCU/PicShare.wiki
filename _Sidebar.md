@@ -14,7 +14,8 @@
   * [04 Related System](https://github.com/PicShare-GCU/PicShare/wiki/Marketing#04-related-system)
   * [05 Difference](https://github.com/PicShare-GCU/PicShare/wiki/Marketing#05-difference)
   * [06 3C](https://github.com/PicShare-GCU/PicShare/wiki/Marketing#06-3c)
-
+  * [07 STP](https://github.com/PicShare-GCU/PicShare/wiki/Marketing#07-stp)
+  * [08 4P](https://github.com/PicShare-GCU/PicShare/wiki/Marketing#08-4p)
 
 # Guide
 * ## [Getting Start](https://github.com/PicShare-GCU/PicShare/wiki/Getting-Start)
