@@ -83,6 +83,9 @@ As above, there were liquor recognition apps and cocktail recipe recommendation 
     > * Just show cocktail recipes
 
 
+# 07 STP
+
+# 08 4P
 
 ## References
 > * 마크로밀엠브레인 트렌드 모니터, ‘2021 주류 음용 Q&A 및 음주 문화 관련 인식 조사’
