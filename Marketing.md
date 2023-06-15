@@ -55,6 +55,8 @@ As above, there were liquor recognition apps and cocktail recipe recommendation 
 > #### There is a comment analysis function. If user B leaves a comment about the taste of user A's cocktail recipe, the program automatically classifies the cocktail into a taste category such as "Sweet, Sour, Dry" through this analysis. If so, other users who have not yet made and tasted user A's cocktail can infer the taste by looking at the category that resulted from the analysis.
 
 # 06 3C
+We analyzed the marketing environment.
+
 ## Customer
 1. Cocktail Beginner
 2. Person who enjoys homesul
@@ -84,8 +86,73 @@ As above, there were liquor recognition apps and cocktail recipe recommendation 
 
 
 # 07 STP
+We will go through the process of segmenting the product market, evaluating it, selecting a target market, and identifying product positioning.
+
+## Segmentation
+**Demographic**
+  * Man and Woman
+  * Over 20
+
+**Psychological**
+  * Who cooks well at home
+  * Who receives foreign liquor
+  * Who receives rare liquor
+  * Who enjoys trying new cocktails
+  * Who exploring drink recipes
+
+**Behavioral**'
+  * Interested in cocktail
+  * Interested in Homesul
+  * Interested in Hometending
+  * Who engaging in online communities
+
+**Geographic**
+  * Areas with internet service
+
+## Targeting
+1. Person who is likely to receive foreign or uncommon liquor as a gift
+2. Person who is interested in Homesul and Hometending
+
+## Positioning
+<img width="70%" alt="image" src="https://github.com/PicShare-GCU/PicShare/assets/49439405/515b5cbc-72b9-4e9d-b481-1c52d46fc39e">
+
+We assumed that the x-axis is the Liquor recognition function and the y-axis is the comment analysis function.
+
+When you see that other competitors are completely biased towards either axis, you can see that our app is an app that has both functions. 
+
+Therefore, it will establish itself as an application that has both convenience and professionalism.
+
 
 # 08 4P
+
+## Product
+![image](https://github.com/PicShare-GCU/PicShare/assets/49439405/b1d0e496-bd8f-477e-afe5-05fd9d0d5ec4)
+
+**Picshare APP**
+  * Cocktail recipe recommendation
+  * Liquor recognition
+  * Community
+  * Taste category analysis 
+
+## Price
+|Basic|Preminum|
+|---|---|
+|Liquor recognition |Liquor recognition|
+|Community|Community|
+||Taste category analysis|
+
+Pricing is basically Liquor aware and community free to use. 
+
+If the user pays a subscription fee, additional taste category analysis function is available.
+
+## Place
+
+It can be downloaded from platforms such as the App Store so that users can access it easily offline. (only Android)
+
+## Promotion
+1. Increase awareness of our app by participating in events, festivals, and online communities related to liquor and cocktail culture.
+2. We also utilize social media platforms to promote our app.
+
 
 ## References
 > * 마크로밀엠브레인 트렌드 모니터, ‘2021 주류 음용 Q&A 및 음주 문화 관련 인식 조사’
